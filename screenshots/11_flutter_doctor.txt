@@ -1,0 +1,44 @@
+[✓] Flutter (Channel stable, 3.50.0, on macOS 26.5 25F71 darwin-arm64, locale uk-PL) [94ms]
+    • Flutter version 3.50.0 on channel stable at /Users/misha/Documents/Codex/flutter-sdk/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision ab2912035e (6 weeks ago), 2026-11-09 08:50:21 -0800
+    • Engine revision 371f77202a
+    • Dart version 3.14.0
+    • DevTools version 2.61.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-record-use, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[✓] Android toolchain - develop for Android devices (Android SDK version 36.0.0) [187ms]
+    • Android SDK at /Users/misha/Library/Android/sdk
+    • Emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+    • Platform android-37.0, build-tools 36.0.0
+    • Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 25.0.4.1+-16960414-b635.79)
+    • All Android licenses accepted.
+
+[!] Xcode - develop for iOS and macOS [52ms]
+    ✗ Xcode installation is incomplete; a full installation is necessary for iOS and macOS development.
+      Download at: https://developer.apple.com/xcode/
+      Or install Xcode via the App Store.
+      Once installed, run:
+        sudo xcode-select --switch /Applications/Xcode.app/Contents/Developer
+        sudo xcodebuild -runFirstLaunch
+    ! CocoaPods not installed.
+        CocoaPods is a package manager for iOS or macOS platform code.
+        Without CocoaPods, plugins will not work on iOS or macOS.
+        For more info, see https://flutter.dev/to/platform-plugins
+      For installation instructions, see https://guides.cocoapods.org/using/getting-started.html#installation
+
+[✓] Chrome - develop for the web [27ms]
+    • Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[✓] Connected device (3 available) [180ms]
+    • sdk gphone64 arm64 (mobile) • emulator-5554 • android-arm64  • Android 17 (API 37) (emulator)
+    • macOS (desktop)             • macos         • darwin-arm64   • macOS 26.5 25F71 darwin-arm64
+    • Chrome (web)                • chrome        • web-javascript • Google Chrome 159.0.8154.108
+
+[✓] Network resources [521ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 1 category.

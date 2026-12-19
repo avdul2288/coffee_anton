@@ -50,109 +50,96 @@ class _MenuScreenState extends State<MenuScreen> {
           ),
         ],
       ),
-      body: CustomScrollView(
-        slivers: [
-          SliverToBoxAdapter(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Container(
+            width: double.infinity,
+            margin: EdgeInsets.all(landscape ? 12 : 16),
+            padding: EdgeInsets.all(landscape ? 12 : 20),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: [Color(0xFF356859), Color(0xFF79A67A)],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+              ),
+              borderRadius: BorderRadius.circular(18),
+              boxShadow: const [
+                BoxShadow(
+                  color: Color(0x33356859),
+                  blurRadius: 18,
+                  offset: Offset(0, 8),
+                ),
+              ],
+            ),
+            child: Row(
               children: [
-                Container(
-                  width: double.infinity,
-                  margin: EdgeInsets.all(landscape ? 12 : 16),
-                  padding: EdgeInsets.all(landscape ? 12 : 20),
-                  decoration: BoxDecoration(
-                    gradient: const LinearGradient(
-                      colors: [Color(0xFF356859), Color(0xFF79A67A)],
-                      begin: Alignment.topLeft,
-                      end: Alignment.bottomRight,
+                CircleAvatar(
+                  radius: landscape ? 22 : 28,
+                  backgroundColor: const Color(0x33FFFFFF),
+                  child: Icon(
+                    Icons.spa_rounded,
+                    color: Colors.white,
+                    size: landscape ? 24 : 30,
+                  ),
+                ),
+                SizedBox(width: landscape ? 10 : 14),
+                Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      'Час для паузи',
+                      style:
+                          (landscape
+                                  ? textTheme.titleMedium
+                                  : textTheme.titleLarge)
+                              ?.copyWith(
+                                color: Colors.white,
+                                fontWeight: FontWeight.w700,
+                              ),
                     ),
-                    borderRadius: BorderRadius.circular(18),
-                    boxShadow: const [
-                      BoxShadow(
-                        color: Color(0x33356859),
-                        blurRadius: 18,
-                        offset: Offset(0, 8),
+                    SizedBox(height: landscape ? 2 : 4),
+                    Text(
+                      'Антон · ІПЗ-41',
+                      style: TextStyle(
+                        color: const Color(0xFFE6F5E8),
+                        fontSize: landscape ? 13 : null,
                       ),
-                    ],
-                  ),
-                  child: Row(
-                    children: [
-                      CircleAvatar(
-                        radius: landscape ? 22 : 28,
-                        backgroundColor: Color(0x33FFFFFF),
-                        child: Icon(
-                          Icons.spa_rounded,
-                          color: Colors.white,
-                          size: landscape ? 24 : 30,
-                        ),
-                      ),
-                      SizedBox(width: landscape ? 10 : 14),
-                      Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            'Час для паузи',
-                            style:
-                                (landscape
-                                        ? textTheme.titleMedium
-                                        : textTheme.titleLarge)
-                                    ?.copyWith(
-                                      color: Colors.white,
-                                      fontWeight: FontWeight.w700,
-                                    ),
-                          ),
-                          SizedBox(height: landscape ? 2 : 4),
-                          Text(
-                            'Антон · ІПЗ-41',
-                            style: TextStyle(
-                              color: const Color(0xFFE6F5E8),
-                              fontSize: landscape ? 13 : null,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
+                    ),
+                  ],
                 ),
-                Padding(
-                  padding: EdgeInsets.symmetric(
-                    horizontal: landscape ? 12 : 16,
-                  ),
-                  child: Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      for (final category in _categories)
-                        ChoiceChip(
-                          label: Text(category),
-                          selected: _category == category,
-                          onSelected: (_) =>
-                              setState(() => _category = category),
-                        ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: 12),
               ],
             ),
           ),
-          SliverPadding(
-            padding: EdgeInsets.all(landscape ? 12 : 16),
-            sliver: SliverGrid(
-              delegate: SliverChildBuilderDelegate(
-                (context, index) => ProductCard(
-                  product: _visible[index],
-                  onTap: () => _open(DetailsScreen(product: _visible[index])),
-                ),
-                childCount: _visible.length,
-              ),
+          Padding(
+            padding: EdgeInsets.symmetric(horizontal: landscape ? 12 : 16),
+            child: Wrap(
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                for (final category in _categories)
+                  ChoiceChip(
+                    label: Text(category),
+                    selected: _category == category,
+                    onSelected: (_) => setState(() => _category = category),
+                  ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 12),
+          Expanded(
+            child: GridView.builder(
+              padding: EdgeInsets.all(landscape ? 12 : 16),
+              itemCount: _visible.length,
               gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
                 crossAxisCount: wide ? 3 : 2,
                 mainAxisSpacing: 12,
                 crossAxisSpacing: 12,
-                // A short landscape card leaves room for its title and price
-                // above the bottom system bar while keeping three columns.
                 childAspectRatio: landscape ? 1.9 : 0.8,
+              ),
+              itemBuilder: (context, index) => ProductCard(
+                product: _visible[index],
+                onTap: () => _open(DetailsScreen(product: _visible[index])),
               ),
             ),
           ),

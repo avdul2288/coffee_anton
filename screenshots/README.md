@@ -16,6 +16,7 @@
 | `09_category_filter.png` | Увімкнений `ChoiceChip` «Матча» і `Badge` кошика |
 | `10_landscape_grid.png` | Три колонки адаптивної сітки в landscape |
 
-Технічні кадри `flutter doctor` та Flutter Inspector робляться лише з
-локального середовища виконавця, тому не імітуються або не замінюються
-штучними зображеннями.
+Журнал `11_flutter_doctor.txt` містить фактичний запуск `flutter doctor -v`:
+Flutter і Android toolchain позначені як готові, а Android-емулятор
+підключений. Скріншоти середовища або Inspector не імітуються штучними
+зображеннями.

@@ -1,5 +1,7 @@
 # Чайна «М’ята» — лабораторна робота 3–5
 
+[![Flutter checks](https://github.com/avdul2288/coffee_anton/actions/workflows/flutter.yml/badge.svg)](https://github.com/avdul2288/coffee_anton/actions/workflows/flutter.yml)
+
 > Багатоекранний Flutter-застосунок для навчальної лабораторної роботи: меню напоїв, деталі позиції, кошик та оформлення замовлення.
 
 ## Інформація про роботу

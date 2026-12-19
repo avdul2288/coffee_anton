@@ -115,6 +115,10 @@ flutter test     → 2/2 tests passed
 |---|---|
 | ![Кошик](screenshots/07_cart_three_items.png) | ![Кошик після Dismissible](screenshots/08_dismissible.png) |
 
+| Базовий стан кошика |
+|---|
+| ![Кошик і підсумок замовлення](screenshots/04_cart.png) |
+
 | Форма оформлення | Успішне оформлення |
 |---|---|
 | ![Форма](screenshots/05_checkout_form.png) | ![Замовлення прийнято](screenshots/06_checkout_success.png) |

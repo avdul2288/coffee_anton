@@ -123,9 +123,6 @@ flutter test     → 2/2 tests passed
 |---|---|
 | ![Форма](screenshots/05_checkout_form.png) | ![Замовлення прийнято](screenshots/06_checkout_success.png) |
 
-| Альбомна орієнтація |
-|---|
-| ![Три колонки в landscape](screenshots/10_landscape_grid.png) |
 
 ---
 
